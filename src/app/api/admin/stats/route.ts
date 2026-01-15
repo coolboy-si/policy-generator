@@ -4,6 +4,8 @@ import connectDB from '@/src/lib/mongodb';
 import User from '@/src/models/User';
 import Contact from '@/src/models/Contact';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req: NextRequest) {
   try {
     const token = req.cookies.get('token')?.value;

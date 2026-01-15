@@ -4,6 +4,8 @@ import { verifyToken } from '@/src/lib/auth';
 import connectDB from '@/src/lib/mongodb';
 import User from '@/src/models/User';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req: NextRequest) {
   try {
     const token = req.cookies.get('token')?.value;

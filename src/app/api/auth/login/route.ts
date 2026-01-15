@@ -3,6 +3,8 @@ import connectDB from '@/src/lib/mongodb';
 import User from '@/src/models/User';
 import { verifyPassword, generateToken } from '@/src/lib/auth';
 
+export const dynamic = 'force-dynamic';
+
 export async function POST(req: NextRequest) {
   try {
     await connectDB();
