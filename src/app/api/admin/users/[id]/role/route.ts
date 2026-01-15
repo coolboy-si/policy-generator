@@ -4,6 +4,8 @@ import connectDB from '@/src/lib/mongodb';
 import User from '@/src/models/User';
 import { verifyToken } from '@/src/lib/auth';
 
+export const dynamic = 'force-dynamic';
+
 export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
     const { id } = await params;

@@ -3,6 +3,8 @@ import { verifyToken } from '@/src/lib/auth';
 import connectDB from '@/src/lib/mongodb';
 import SEO from '@/src/models/SEO';
 
+export const dynamic = 'force-dynamic';
+
 export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
     const { id } = await params;
