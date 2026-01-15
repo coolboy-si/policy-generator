@@ -1,7 +1,8 @@
+// src\lib\auth.ts
 import jwt from 'jsonwebtoken';
 import bcrypt from 'bcryptjs';
 
-const JWT_SECRET = process.env.JWT_SECRET || 'your-secret-key-change-in-production';
+const JWT_SECRET = process.env.JWT_SECRET ||'JWT_SECRET';
 
 export async function hashPassword(password: string): Promise<string> {
   return await bcrypt.hash(password, 10);

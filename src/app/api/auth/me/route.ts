@@ -1,3 +1,4 @@
+// src\app\api\auth\me\route.ts
 import { NextRequest, NextResponse } from 'next/server';
 import { verifyToken } from '@/src/lib/auth';
 import connectDB from '@/src/lib/mongodb';
